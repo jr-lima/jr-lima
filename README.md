@@ -50,7 +50,7 @@ Desenvolvedor full stack júnior com diferencial: **experiência em vendas e ges
 Os 6 repositórios abaixo representam meu melhor trabalho público (versões sanitizadas para portfólio):
 
 1. **[mrv-showcase](https://github.com/jr-lima/mrv-showcase)** — Lead Automation (sanitizado)
-2. **[crm-backend-showcase](https://github.com/jr-lima/crm-backend-showcase)** — FastAPI Multi-tenant (sanitizado)
+2. **[crm-backend-showcase-v2](https://github.com/jr-lima/crm-backend-showcase-v2)** — FastAPI Multi-tenant (sanitizado)
 3. **[crm-frontend-showcase](https://github.com/jr-lima/crm-frontend-showcase)** — Next.js 14 Dashboard (sanitizado)
 4. **[crm-imlabs-wa-showcase](https://github.com/jr-lima/crm-imlabs-wa-showcase)** — WhatsApp Integration (sanitizado)
 5. **[automation-scripts](https://github.com/jr-lima/automation-scripts)** — Scripts de automação e monitoramento
