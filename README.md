@@ -9,7 +9,7 @@
 Desenvolvedor full stack júnior com diferencial: **experiência em vendas e gestão comercial**. Construo as ferramentas que a área comercial usa — sei o problema porque já estive do outro lado da mesa.
 
 - **Stack:** TypeScript, Node.js, Python, APIs REST, PostgreSQL, Docker, AWS
-- **Formação:** Gran Faculdade (desde 2024) · Common Core 42 São Paulo (2023–2025)
+- **Formação:** Ciência da Computação (graduação, desde 2024) · Common Core 42 São Paulo (2023–2025)
 - **Idiomas:** Português (nativo) · Inglês (avançado)
 
 ---
